@@ -68,10 +68,11 @@ a { color: var(--sea); }
 .home main { padding: 1rem 16px 0; }
 
 .setup {
-  max-width: 1060px; margin: 0 auto 1.2rem;
+  max-width: 1060px; margin: 1.4rem auto 0;
   display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem;
   padding: 1rem 1.2rem; background: #fff; border: 3px solid var(--sea); border-radius: var(--radius);
 }
+.setup-title { flex-basis: 100%; margin: 0; font-size: 1.3rem; color: var(--sea); }
 .setup-field { display: flex; flex-direction: column; gap: 0.2rem; }
 .setup-field label, .setup-field .label { font-weight: 700; }
 .setup select {
