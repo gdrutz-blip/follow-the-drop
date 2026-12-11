@@ -19,7 +19,16 @@
     </header>
 
     <main>
-      <form class="setup" id="setup" aria-label="Game settings">
+      <div class="cabinet">
+        <div class="marquee" aria-hidden="true">FOLLOW THE DROP · CHOOSE A STOP</div>
+        <div class="screen">
+          <ol class="tiles" id="tiles" aria-label="Stops"></ol>
+        </div>
+        <div class="controls" aria-hidden="true"><span class="wave"></span><span class="btn-dot a"></span><span class="btn-dot b"></span></div>
+      </div>
+
+      <form class="setup" id="setup" aria-labelledby="review-heading">
+        <h2 class="setup-title" id="review-heading">Full class and unit review</h2>
         <div class="setup-field">
           <label for="upto">We’ve learned up to</label>
           <select id="upto"></select>
@@ -41,14 +50,6 @@
           <span class="trip-note" id="trip-note"></span>
         </div>
       </form>
-
-      <div class="cabinet">
-        <div class="marquee" aria-hidden="true">FOLLOW THE DROP · CHOOSE A STOP</div>
-        <div class="screen">
-          <ol class="tiles" id="tiles" aria-label="Stops"></ol>
-        </div>
-        <div class="controls" aria-hidden="true"><span class="wave"></span><span class="btn-dot a"></span><span class="btn-dot b"></span></div>
-      </div>
     </main>
 
     <footer class="home-footer">
